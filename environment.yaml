@@ -64,12 +64,13 @@ dependencies:
       - hgtk
       - Korpora
       # - fasttext
-      # - fasttext-wheel
+      - fasttext-wheel
       - sentencepiece
       - protobuf>=5.26.0
       - tiktoken
       - ultralytics
       - medmnist
+      - easyocr
  
       # -------------------------------------------------------------
       # [Mecab 설치 가이드]

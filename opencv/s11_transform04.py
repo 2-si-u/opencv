@@ -13,7 +13,7 @@ def on_mouse(event,  x,  y, flage, params):
         if len(pts) == 4:
             print("\nsrcQuad =", pts)
 
-img = cv2.imread("./images/card_m.jpg")
+img = cv2.imread("./images/shu_person.jpg")
 canvas = img.copy()
 
 cv2.imshow("pick", canvas)
